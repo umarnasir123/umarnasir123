@@ -12,15 +12,15 @@
   @media (prefers-reduced-motion: reduce){*{animation:none!important}}
   
 </style>
-<rect width="620" height="320" rx="24" fill="#07182B"/>
-<rect x="1" y="1" width="618" height="318" rx="23" fill="none" stroke="#1E4A73" stroke-width="2"/>
-<rect x="56" y="49" width="26" height="4" rx="2" fill="#FF8A7A"/><text x="94" y="62" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="3.5" fill="#A9C0D4">GITHUB STATS</text><g class="fade d1">
-<text x="56" y="142" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#FFF6E9">2</text>
-<text x="56" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="1.5" fill="#A9C0D4">PUBLIC REPOS</text></g><g class="fade d2">
-<text x="328" y="142" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#FFF6E9">1</text>
-<text x="328" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="1.5" fill="#A9C0D4">FOLLOWER</text></g><g class="fade d3">
-<text x="56" y="234" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#FFF6E9">2023</text>
-<text x="56" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="1.5" fill="#A9C0D4">ON GITHUB SINCE</text></g><g class="fade d4">
-<text x="328" y="234" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#FF8A7A">0</text>
-<text x="328" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="1.5" fill="#A9C0D4">PARTICIPANT OVERLAP</text></g>
+<rect width="620" height="320" rx="24" fill="#050505"/>
+<rect x="1" y="1" width="618" height="318" rx="23" fill="none" stroke="#3B0A6B" stroke-width="2"/>
+<rect x="56" y="49" width="26" height="4" rx="2" fill="#00E5FF"/><text x="94" y="62" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="3.5" fill="#B8A9CC">GITHUB STATS</text><g class="fade d1">
+<text x="56" y="142" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#FAF5EC">2</text>
+<text x="56" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="1.5" fill="#B8A9CC">PUBLIC REPOS</text></g><g class="fade d2">
+<text x="328" y="142" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#FAF5EC">1</text>
+<text x="328" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="1.5" fill="#B8A9CC">FOLLOWER</text></g><g class="fade d3">
+<text x="56" y="234" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#FAF5EC">2023</text>
+<text x="56" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="1.5" fill="#B8A9CC">ON GITHUB SINCE</text></g><g class="fade d4">
+<text x="328" y="234" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#00E5FF">0</text>
+<text x="328" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="1.5" fill="#B8A9CC">PARTICIPANT OVERLAP</text></g>
 </svg>

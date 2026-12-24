@@ -12,11 +12,11 @@
   @media (prefers-reduced-motion: reduce){*{animation:none!important}}
   
 </style>
-<rect width="300" height="110" rx="24" fill="#FFF6E9"/>
-<rect x="1" y="1" width="298" height="108" rx="23" fill="none" stroke="#EBDCC4" stroke-width="2"/>
+<rect width="300" height="110" rx="24" fill="#FAF5EC"/>
+<rect x="1" y="1" width="298" height="108" rx="23" fill="none" stroke="#E8DCC8" stroke-width="2"/>
 
-<circle cx="42" cy="55" r="7" fill="#FF6F61"/>
-<text class="fade" x="66" y="54" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="23" font-weight="750" fill="#102A43">Stress Repo</text>
-<text class="fade d1" x="66" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#5B7A92">NeuroPulse live</text>
+<circle cx="42" cy="55" r="7" fill="#3B0A6B"/>
+<text class="fade" x="66" y="54" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="23" font-weight="750" fill="#050505">Stress Repo</text>
+<text class="fade d1" x="66" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#6B5B7A">NeuroPulse live</text>
 
 </svg>

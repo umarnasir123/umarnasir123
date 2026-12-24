@@ -12,11 +12,11 @@
   @media (prefers-reduced-motion: reduce){*{animation:none!important}}
   
 </style>
-<rect width="1280" height="140" rx="24" fill="#FFF6E9"/>
-<rect x="1" y="1" width="1278" height="138" rx="23" fill="none" stroke="#EBDCC4" stroke-width="2"/>
+<rect width="1280" height="140" rx="24" fill="#FAF5EC"/>
+<rect x="1" y="1" width="1278" height="138" rx="23" fill="none" stroke="#E8DCC8" stroke-width="2"/>
 
-<text class="fade" x="84" y="86" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="#102A43">Selected <tspan fill="#FF6F61">work</tspan></text>
-<rect x="86" y="104" width="72" height="5" rx="2.5" fill="#FF6F61"/>
-<text class="fade d1" x="1196" y="86" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" letter-spacing="2" fill="#5B7A92">04 PROJECTS →</text>
+<text class="fade" x="84" y="86" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="#050505">Selected <tspan fill="#3B0A6B">work</tspan></text>
+<rect x="86" y="104" width="72" height="5" rx="2.5" fill="#3B0A6B"/>
+<text class="fade d1" x="1196" y="86" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" letter-spacing="2" fill="#6B5B7A">04 PROJECTS →</text>
 
 </svg>

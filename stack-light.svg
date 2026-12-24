@@ -12,31 +12,31 @@
   @media (prefers-reduced-motion: reduce){*{animation:none!important}}
   
 </style>
-<rect width="1280" height="292" rx="24" fill="#FFF6E9"/>
-<rect x="1" y="1" width="1278" height="290" rx="23" fill="none" stroke="#EBDCC4" stroke-width="2"/>
-<rect x="84" y="53" width="26" height="4" rx="2" fill="#FF6F61"/><text x="122" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="3.5" fill="#5B7A92">STACK</text><g class="fade d1">
-<rect x="84" y="104" width="258" height="56" rx="16" fill="#FFFDF7" stroke="#EBDCC4" stroke-width="1.5"/>
-<rect x="104" y="124" width="15" height="15" rx="4" fill="#FF6F61"/>
-<text x="134" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="650" fill="#102A43">Python</text></g><g class="fade d2">
-<rect x="366" y="104" width="258" height="56" rx="16" fill="#FFFDF7" stroke="#EBDCC4" stroke-width="1.5"/>
-<rect x="386" y="124" width="15" height="15" rx="4" fill="#163A5F"/>
-<text x="416" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="650" fill="#102A43">XGBoost</text></g><g class="fade d3">
-<rect x="648" y="104" width="258" height="56" rx="16" fill="#FFFDF7" stroke="#EBDCC4" stroke-width="1.5"/>
-<rect x="668" y="124" width="15" height="15" rx="4" fill="#163A5F"/>
-<text x="698" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="650" fill="#102A43">scikit-learn</text></g><g class="fade d4">
-<rect x="930" y="104" width="258" height="56" rx="16" fill="#FFFDF7" stroke="#EBDCC4" stroke-width="1.5"/>
-<rect x="950" y="124" width="15" height="15" rx="4" fill="#FF6F61"/>
-<text x="980" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="650" fill="#102A43">Streamlit</text></g><g class="fade d1">
-<rect x="84" y="180" width="258" height="56" rx="16" fill="#FFFDF7" stroke="#EBDCC4" stroke-width="1.5"/>
-<rect x="104" y="200" width="15" height="15" rx="4" fill="#163A5F"/>
-<text x="134" y="216" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="650" fill="#102A43">Dash</text></g><g class="fade d2">
-<rect x="366" y="180" width="258" height="56" rx="16" fill="#FFFDF7" stroke="#EBDCC4" stroke-width="1.5"/>
-<rect x="386" y="200" width="15" height="15" rx="4" fill="#163A5F"/>
-<text x="416" y="216" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="650" fill="#102A43">Mistral · Ollama</text></g><g class="fade d3">
-<rect x="648" y="180" width="258" height="56" rx="16" fill="#FFFDF7" stroke="#EBDCC4" stroke-width="1.5"/>
-<rect x="668" y="200" width="15" height="15" rx="4" fill="#FF6F61"/>
-<text x="698" y="216" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="650" fill="#102A43">Google Colab</text></g><g class="fade d4">
-<rect x="930" y="180" width="258" height="56" rx="16" fill="#FFFDF7" stroke="#EBDCC4" stroke-width="1.5"/>
-<rect x="950" y="200" width="15" height="15" rx="4" fill="#163A5F"/>
-<text x="980" y="216" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="650" fill="#102A43">Git · GitHub</text></g>
+<rect width="1280" height="292" rx="24" fill="#FAF5EC"/>
+<rect x="1" y="1" width="1278" height="290" rx="23" fill="none" stroke="#E8DCC8" stroke-width="2"/>
+<rect x="84" y="53" width="26" height="4" rx="2" fill="#3B0A6B"/><text x="122" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="3.5" fill="#6B5B7A">STACK</text><g class="fade d1">
+<rect x="84" y="104" width="258" height="56" rx="16" fill="#FFFDF8" stroke="#E8DCC8" stroke-width="1.5"/>
+<rect x="104" y="124" width="15" height="15" rx="4" fill="#3B0A6B"/>
+<text x="134" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="650" fill="#050505">Python</text></g><g class="fade d2">
+<rect x="366" y="104" width="258" height="56" rx="16" fill="#FFFDF8" stroke="#E8DCC8" stroke-width="1.5"/>
+<rect x="386" y="124" width="15" height="15" rx="4" fill="#00B8D4"/>
+<text x="416" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="650" fill="#050505">XGBoost</text></g><g class="fade d3">
+<rect x="648" y="104" width="258" height="56" rx="16" fill="#FFFDF8" stroke="#E8DCC8" stroke-width="1.5"/>
+<rect x="668" y="124" width="15" height="15" rx="4" fill="#00B8D4"/>
+<text x="698" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="650" fill="#050505">scikit-learn</text></g><g class="fade d4">
+<rect x="930" y="104" width="258" height="56" rx="16" fill="#FFFDF8" stroke="#E8DCC8" stroke-width="1.5"/>
+<rect x="950" y="124" width="15" height="15" rx="4" fill="#3B0A6B"/>
+<text x="980" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="650" fill="#050505">Streamlit</text></g><g class="fade d1">
+<rect x="84" y="180" width="258" height="56" rx="16" fill="#FFFDF8" stroke="#E8DCC8" stroke-width="1.5"/>
+<rect x="104" y="200" width="15" height="15" rx="4" fill="#00B8D4"/>
+<text x="134" y="216" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="650" fill="#050505">Dash</text></g><g class="fade d2">
+<rect x="366" y="180" width="258" height="56" rx="16" fill="#FFFDF8" stroke="#E8DCC8" stroke-width="1.5"/>
+<rect x="386" y="200" width="15" height="15" rx="4" fill="#00B8D4"/>
+<text x="416" y="216" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="650" fill="#050505">Mistral · Ollama</text></g><g class="fade d3">
+<rect x="648" y="180" width="258" height="56" rx="16" fill="#FFFDF8" stroke="#E8DCC8" stroke-width="1.5"/>
+<rect x="668" y="200" width="15" height="15" rx="4" fill="#3B0A6B"/>
+<text x="698" y="216" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="650" fill="#050505">Google Colab</text></g><g class="fade d4">
+<rect x="930" y="180" width="258" height="56" rx="16" fill="#FFFDF8" stroke="#E8DCC8" stroke-width="1.5"/>
+<rect x="950" y="200" width="15" height="15" rx="4" fill="#00B8D4"/>
+<text x="980" y="216" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="650" fill="#050505">Git · GitHub</text></g>
 </svg>

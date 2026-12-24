@@ -12,16 +12,16 @@
   @media (prefers-reduced-motion: reduce){*{animation:none!important}}
   
 </style>
-<rect width="620" height="320" rx="24" fill="#07182B"/>
-<rect x="1" y="1" width="618" height="318" rx="23" fill="none" stroke="#1E4A73" stroke-width="2"/>
-<rect x="56" y="49" width="26" height="4" rx="2" fill="#FF8A7A"/><text x="94" y="62" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="3.5" fill="#A9C0D4">TOP LANGUAGES</text><g class="fade d1">
-<text x="56" y="116" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="650" fill="#FFF6E9">Python</text>
-<rect x="56" y="130" width="508" height="10" rx="5" fill="#3A2A33"/>
-<rect x="56" y="130" width="467" height="10" rx="5" fill="#FF8A7A"/></g><g class="fade d2">
-<text x="56" y="178" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="650" fill="#FFF6E9">Jupyter Notebook</text>
-<rect x="56" y="192" width="508" height="10" rx="5" fill="#3A2A33"/>
-<rect x="56" y="192" width="375" height="10" rx="5" fill="#FFA99B"/></g><g class="fade d3">
-<text x="56" y="240" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="650" fill="#FFF6E9">Markdown</text>
-<rect x="56" y="254" width="508" height="10" rx="5" fill="#3A2A33"/>
-<rect x="56" y="254" width="233" height="10" rx="5" fill="#FFA99B"/></g><text x="56" y="300" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#A9C0D4">from public repositories</text>
+<rect width="620" height="320" rx="24" fill="#050505"/>
+<rect x="1" y="1" width="618" height="318" rx="23" fill="none" stroke="#3B0A6B" stroke-width="2"/>
+<rect x="56" y="49" width="26" height="4" rx="2" fill="#00E5FF"/><text x="94" y="62" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="3.5" fill="#B8A9CC">TOP LANGUAGES</text><g class="fade d1">
+<text x="56" y="116" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="650" fill="#FAF5EC">Python</text>
+<rect x="56" y="130" width="508" height="10" rx="5" fill="#1A0F33"/>
+<rect x="56" y="130" width="467" height="10" rx="5" fill="#00E5FF"/></g><g class="fade d2">
+<text x="56" y="178" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="650" fill="#FAF5EC">Jupyter Notebook</text>
+<rect x="56" y="192" width="508" height="10" rx="5" fill="#1A0F33"/>
+<rect x="56" y="192" width="375" height="10" rx="5" fill="#FAF5EC"/></g><g class="fade d3">
+<text x="56" y="240" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="650" fill="#FAF5EC">Markdown</text>
+<rect x="56" y="254" width="508" height="10" rx="5" fill="#1A0F33"/>
+<rect x="56" y="254" width="233" height="10" rx="5" fill="#FAF5EC"/></g><text x="56" y="300" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#B8A9CC">from public repositories</text>
 </svg>

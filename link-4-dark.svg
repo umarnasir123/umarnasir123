@@ -12,11 +12,11 @@
   @media (prefers-reduced-motion: reduce){*{animation:none!important}}
   
 </style>
-<rect width="300" height="110" rx="24" fill="#07182B"/>
-<rect x="1" y="1" width="298" height="108" rx="23" fill="none" stroke="#1E4A73" stroke-width="2"/>
+<rect width="300" height="110" rx="24" fill="#050505"/>
+<rect x="1" y="1" width="298" height="108" rx="23" fill="none" stroke="#3B0A6B" stroke-width="2"/>
 
-<circle cx="42" cy="55" r="7" fill="#FF8A7A"/>
-<text class="fade" x="66" y="54" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="23" font-weight="750" fill="#FFF6E9">Colab</text>
-<text class="fade d1" x="66" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#A9C0D4">run the notebooks</text>
+<circle cx="42" cy="55" r="7" fill="#00E5FF"/>
+<text class="fade" x="66" y="54" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="23" font-weight="750" fill="#FAF5EC">Colab</text>
+<text class="fade d1" x="66" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#B8A9CC">run the notebooks</text>
 
 </svg>

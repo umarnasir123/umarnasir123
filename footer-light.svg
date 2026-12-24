@@ -12,10 +12,10 @@
   @media (prefers-reduced-motion: reduce){*{animation:none!important}}
   
 </style>
-<rect width="1280" height="140" rx="24" fill="#FFF6E9"/>
-<rect x="1" y="1" width="1278" height="138" rx="23" fill="none" stroke="#EBDCC4" stroke-width="2"/>
+<rect width="1280" height="140" rx="24" fill="#FAF5EC"/>
+<rect x="1" y="1" width="1278" height="138" rx="23" fill="none" stroke="#E8DCC8" stroke-width="2"/>
 
-<polyline points="84,52 430,52 458,52 474,34 492,68 506,42 518,52 1196,52" fill="none" stroke="#FF6F61" stroke-opacity="0.25" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><polyline class="pulse" points="84,52 430,52 458,52 474,34 492,68 506,42 518,52 1196,52" fill="none" stroke="#FF6F61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text class="fade" x="640" y="104" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#5B7A92">$ git push origin main — <tspan font-weight="700" fill="#102A43">Everything up-to-date</tspan><tspan class="blink" fill="#FF6F61"> ▌</tspan></text>
+<polyline points="84,52 430,52 458,52 474,34 492,68 506,42 518,52 1196,52" fill="none" stroke="#3B0A6B" stroke-opacity="0.25" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><polyline class="pulse" points="84,52 430,52 458,52 474,34 492,68 506,42 518,52 1196,52" fill="none" stroke="#3B0A6B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="fade" x="640" y="104" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#6B5B7A">$ git push origin main — <tspan font-weight="700" fill="#050505">Everything up-to-date</tspan><tspan class="blink" fill="#3B0A6B"> ▌</tspan></text>
 
 </svg>

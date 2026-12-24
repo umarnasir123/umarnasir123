@@ -12,20 +12,20 @@
   @media (prefers-reduced-motion: reduce){*{animation:none!important}}
   
 </style>
-<rect width="1280" height="320" rx="24" fill="#FFF6E9"/>
-<rect x="1" y="1" width="1278" height="318" rx="23" fill="none" stroke="#EBDCC4" stroke-width="2"/>
+<rect width="1280" height="320" rx="24" fill="#FAF5EC"/>
+<rect x="1" y="1" width="1278" height="318" rx="23" fill="none" stroke="#E8DCC8" stroke-width="2"/>
 
-<rect x="84" y="53" width="26" height="4" rx="2" fill="#FF6F61"/><text x="122" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="3.5" fill="#5B7A92">ABOUT — GIT LOG</text>
-<line x1="96" y1="96" x2="96" y2="272" stroke="#EBDCC4" stroke-width="2"/>
+<rect x="84" y="53" width="26" height="4" rx="2" fill="#3B0A6B"/><text x="122" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="3.5" fill="#6B5B7A">ABOUT — GIT LOG</text>
+<line x1="96" y1="96" x2="96" y2="272" stroke="#E8DCC8" stroke-width="2"/>
 <g class="fade d1">
-<circle cx="96" cy="112" r="5" fill="#FF6F61"/>
-<text x="124" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#102A43"><tspan font-weight="700" fill="#FF6F61">feat:</tspan>  multi-agent healthcare systems with two cooperating agents</text></g><g class="fade d2">
-<circle cx="96" cy="158" r="5" fill="#FF6F61"/>
-<text x="124" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#102A43"><tspan font-weight="700" fill="#FF6F61">fix:</tspan>  data leakage — held-out participants, never unseen rows only</text></g><g class="fade d3">
-<circle cx="96" cy="204" r="5" fill="#FF6F61"/>
-<text x="124" y="210" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#102A43"><tspan font-weight="700" fill="#FF6F61">build:</tspan>  NeuroPulse Advance System · F1 0.452 · ROC-AUC 0.631</text></g><g class="fade d4">
-<circle cx="96" cy="250" r="5" fill="#FF6F61"/>
-<text x="124" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#102A43"><tspan font-weight="700" fill="#FF6F61">learn:</tspan>  agentic AI, evaluation science, and shipping in public</text></g>
-<text class="fade d4" x="124" y="292" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#5B7A92">$ git log --oneline --author="Umar Nasir"<tspan class="blink" fill="#FF6F61"> ▌</tspan></text>
+<circle cx="96" cy="112" r="5" fill="#3B0A6B"/>
+<text x="124" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#050505"><tspan font-weight="700" fill="#3B0A6B">feat:</tspan>  multi-agent healthcare systems with two cooperating agents</text></g><g class="fade d2">
+<circle cx="96" cy="158" r="5" fill="#3B0A6B"/>
+<text x="124" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#050505"><tspan font-weight="700" fill="#3B0A6B">fix:</tspan>  data leakage — held-out participants, never unseen rows only</text></g><g class="fade d3">
+<circle cx="96" cy="204" r="5" fill="#3B0A6B"/>
+<text x="124" y="210" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#050505"><tspan font-weight="700" fill="#3B0A6B">build:</tspan>  NeuroPulse Advance System · F1 0.452 · ROC-AUC 0.631</text></g><g class="fade d4">
+<circle cx="96" cy="250" r="5" fill="#3B0A6B"/>
+<text x="124" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#050505"><tspan font-weight="700" fill="#3B0A6B">learn:</tspan>  agentic AI, evaluation science, and shipping in public</text></g>
+<text class="fade d4" x="124" y="292" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#6B5B7A">$ git log --oneline --author="Umar Nasir"<tspan class="blink" fill="#3B0A6B"> ▌</tspan></text>
 
 </svg>

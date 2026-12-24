@@ -12,13 +12,13 @@
   @media (prefers-reduced-motion: reduce){*{animation:none!important}}
   
 </style>
-<rect width="620" height="240" rx="24" fill="#FFF6E9"/>
-<rect x="1" y="1" width="618" height="238" rx="23" fill="none" stroke="#EBDCC4" stroke-width="2"/>
+<rect width="620" height="240" rx="24" fill="#FAF5EC"/>
+<rect x="1" y="1" width="618" height="238" rx="23" fill="none" stroke="#E8DCC8" stroke-width="2"/>
 
-<text class="fade" x="52" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" letter-spacing="2" fill="#FF6F61">02 / AGENTS</text>
-<text class="fade d1" x="52" y="124" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="31" font-weight="800" fill="#102A43">Agentic Stress Monitoring</text>
-<text class="fade d2" x="52" y="162" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" fill="#5B7A92">Two agents over wearable HR + RR signals</text>
-<text class="fade d3" x="52" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#5B7A92">Model Agent  ·  Clinical Summary</text>
-<text x="568" y="74" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#FF6F61">↗</text>
+<text class="fade" x="52" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" letter-spacing="2" fill="#3B0A6B">02 / AGENTS</text>
+<text class="fade d1" x="52" y="124" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="31" font-weight="800" fill="#050505">Agentic Stress Monitoring</text>
+<text class="fade d2" x="52" y="162" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" fill="#6B5B7A">Two agents over wearable HR + RR signals</text>
+<text class="fade d3" x="52" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" fill="#6B5B7A">Model Agent  ·  Clinical Summary</text>
+<text x="568" y="74" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#3B0A6B">↗</text>
 
 </svg>
